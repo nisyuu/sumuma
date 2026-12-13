@@ -12,7 +12,8 @@ on:
 jobs:
   django:
     name: Django (check / collectstatic / test)
-    runs-on: ubuntu-latest
+    # ubuntu-latest (26.04) には Python 3.13.2 のビルドが無いため、本番と同じ版を使えるよう固定する
+    runs-on: ubuntu-24.04
     env:
       SECRET_KEY: ci-secret-key
       DEBUG: 'False'
