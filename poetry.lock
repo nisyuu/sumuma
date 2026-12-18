@@ -781,14 +781,14 @@ django = ">=5.2"
 
 [[package]]
 name = "drf-api-logger"
-version = "1.5.0"
+version = "1.5.1"
 description = "API request and response logging for Django REST Framework, Flask, and FastAPI."
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "drf_api_logger-1.5.0-py3-none-any.whl", hash = "sha256:74aa8d5f3766ac20a395455e6a3c9039011a90bf50240d6565468422a5e8c4c0"},
-    {file = "drf_api_logger-1.5.0.tar.gz", hash = "sha256:9d04914d14ed4c5305b9d47e5ac0c0e58cf1cf5c66eccb60dca651780586ec87"},
+    {file = "drf_api_logger-1.5.1-py3-none-any.whl", hash = "sha256:0aa967dc085a0a627124925577eca03f9cd6de39588f4f53f6764555c2c91178"},
+    {file = "drf_api_logger-1.5.1.tar.gz", hash = "sha256:1f2e4f614c2faa6f0e3f5cd45f38e7f8e0173e30df143329b002b83da4926ade"},
 ]
 
 [package.dependencies]
