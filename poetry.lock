@@ -699,14 +699,14 @@ testing = ["coverage[toml] (>=5.0a4)", "pytest (>=4.6.11)", "setuptools (>=71.0.
 
 [[package]]
 name = "django-import-export"
-version = "4.4.7"
+version = "4.4.8"
 description = "Django application and library for importing and exporting data with included admin integration."
 optional = false
 python-versions = ">=3.9"
 groups = ["main"]
 files = [
-    {file = "django_import_export-4.4.7-py3-none-any.whl", hash = "sha256:c034cb46086a1ae9446489d59c14d7fd92d24b7492e5ca81b39903e04fb09bc4"},
-    {file = "django_import_export-4.4.7.tar.gz", hash = "sha256:529c4d886c62946da2ff8a7cf5e925c05f91f5ea6b7b1b5a476f3cb0e359edcb"},
+    {file = "django_import_export-4.4.8-py3-none-any.whl", hash = "sha256:745a1eef9ce1f14e8082258de0c3203643e8cae1b9b2ef9001f250cc7b3f6a17"},
+    {file = "django_import_export-4.4.8.tar.gz", hash = "sha256:deee808cdd98811d00b13f7a1901eaacf8f6201a1ad91f0ee137e22f155a0158"},
 ]
 
 [package.dependencies]
@@ -781,14 +781,14 @@ django = ">=5.2"
 
 [[package]]
 name = "drf-api-logger"
-version = "1.5.0"
+version = "1.5.1"
 description = "API request and response logging for Django REST Framework, Flask, and FastAPI."
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "drf_api_logger-1.5.0-py3-none-any.whl", hash = "sha256:74aa8d5f3766ac20a395455e6a3c9039011a90bf50240d6565468422a5e8c4c0"},
-    {file = "drf_api_logger-1.5.0.tar.gz", hash = "sha256:9d04914d14ed4c5305b9d47e5ac0c0e58cf1cf5c66eccb60dca651780586ec87"},
+    {file = "drf_api_logger-1.5.1-py3-none-any.whl", hash = "sha256:0aa967dc085a0a627124925577eca03f9cd6de39588f4f53f6764555c2c91178"},
+    {file = "drf_api_logger-1.5.1.tar.gz", hash = "sha256:1f2e4f614c2faa6f0e3f5cd45f38e7f8e0173e30df143329b002b83da4926ade"},
 ]
 
 [package.dependencies]
@@ -1833,18 +1833,18 @@ files = [
 
 [[package]]
 name = "urllib3"
-version = "2.8.0"
+version = "2.8.1"
 description = "HTTP library with thread-safe connection pooling, file post, and more."
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "urllib3-2.8.0-py3-none-any.whl", hash = "sha256:0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3"},
-    {file = "urllib3-2.8.0.tar.gz", hash = "sha256:63bf2ead4c879426ebf22ef2a781eeb4aa3b4ae798a0435506f8687fd5bb9b63"},
+    {file = "urllib3-2.8.1-py3-none-any.whl", hash = "sha256:12e17a1ecf5a4b92c85b50e43c624b039033bf0ffadb98f77cd8e53fa57b0435"},
+    {file = "urllib3-2.8.1.tar.gz", hash = "sha256:e7d3300530d62cdca7358781619e2d9ec169098e948ec0a2c5bef45b652f6b95"},
 ]
 
 [package.extras]
-brotli = ["brotli (>=1.2.0) ; platform_python_implementation == \"CPython\"", "brotlicffi (>=1.2.0.0) ; platform_python_implementation != \"CPython\""]
+brotli = ["brotli (>=1.2.0) ; platform_python_implementation == \"CPython\"", "brotlicffi (>=1.2.1.0) ; platform_python_implementation != \"CPython\""]
 h2 = ["h2 (>=4,<5)"]
 socks = ["pysocks (>=1.5.6,!=1.5.7,<2.0)"]
 zstd = ["backports-zstd (>=1.0.0) ; python_version < \"3.14\""]
@@ -2019,4 +2019,4 @@ dev = ["pytest", "setuptools"]
 [metadata]
 lock-version = "2.1"
 python-versions = "3.13.2"
-content-hash = "fcce89abb906567ea81e187a10d4c16042c2a45e336362230b6d4999ab3ce0a6"
+content-hash = "289bfbf4dd11c7164f02a182e174d7c008657e11635c0e2d7073e4a6447054ee"
